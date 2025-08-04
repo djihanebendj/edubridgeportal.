@@ -1,0 +1,75 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* الجسم العام */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* رأس الموقع */
+.site-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #002b5c;
+  color: white;
+  padding: 15px 30px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+}
+
+.logo-container img.logo {
+  height: 60px;
+  margin-right: 15px;
+}
+
+.site-header h1 {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* شريط التنقل */
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.main-nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.main-nav a:hover {
+  color: #ffcc00;
+}
+
+/* المحتوى الرئيسي */
+.main-content {
+  padding: 40px 30px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* الفوتر */
+footer {
+  background-color: #002b5c;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 14px;
+}
